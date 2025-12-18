@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Business Card Generator</title>
+ <link rel="stylesheet" href="webproject.css">
+</head>
+<body>
+
+  <h1>Virtual Business Card Generator</h1>
+
+  <div class="container">
+    
+    <!-- FORM -->
+    <div class="form-box">
+      <h3>Enter Your Details</h3>
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="text" id="title" placeholder="Job Title">
+      <input type="text" id="phone" placeholder="Phone Number">
+      <input type="email" id="email" placeholder="Email Address">
+      <input type="text" id="company" placeholder="Company Name">
+      <button onclick="generateCard()">Generate Card</button>
+    </div>
+
+    <!-- BUSINESS CARD -->
+    <div class="card-box hidden" id="cardBox">
+      <h3>Your Business Card</h3>
+      <div class="card">
+        <h1 id="cardName"></h1>
+        <p id="cardTitle"></p>
+        <p id="cardCompany"></p>
+        <hr>
+        <p id="cardPhone"></p>
+        <p id="cardEmail"></p>
+        
+      <br>
+      <button onclick="window.print()">Download / Print</button>
+    </div>
+<script src="webproject.js" ></script>
+  </div>
+
+  
+
+</body>
+</html>
